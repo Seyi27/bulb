@@ -145,7 +145,7 @@ export default function Footer() {
           {/* Divider + copyright */}
           <div className="mt-14 border-t border-white/10 pt-8 text-center sm:mt-16 lg:mt-20">
             <p className="text-base text-green-1">
-              &copy; {new Date().getFullYear()} Bulb.
+              &copy; 2026 Bulb.
             </p>
           </div>
         </div>
