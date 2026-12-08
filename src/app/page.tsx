@@ -16,7 +16,7 @@ export default function Home() {
     <div>
       <Hero />
       <DashboardShowcase />
-      <PartnersMarquee />
+      {/* <PartnersMarquee /> */}
       <BillHighlights />
       <FitsInTabs />
       <BulbApiFeatures />
