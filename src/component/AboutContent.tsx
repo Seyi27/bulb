@@ -20,7 +20,7 @@ const AboutContent = () => {
               light, often through a business they trust on their street or in
               their app. Those businesses shouldn&rsquo;t need ten integrations
               and ten wallets to serve them. Bulb gives them one, with a team
-              that picks up the phone. We&rsquo;re the team behind Lantern.
+              that picks up the phone.
             </p>
           </div>
 
